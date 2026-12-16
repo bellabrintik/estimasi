@@ -1,0 +1,91 @@
+/* Mengatur latar belakang seluruh halaman agar berada di tengah layar */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Desain kotak kartu utama */
+.kartu {
+  background-color: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 380px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22px;
+  color: #1f2937;
+}
+
+.subjudul {
+  margin: 6px 0 24px 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Mengatur label agar berada di atas kotak input */
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+/* Mempercantik kotak ketik angka */
+/* Ubah bagian 'input' yang lama menjadi 'input, select' seperti ini: */
+input, select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #ffffff;
+}
+
+/* Mendesain tombol hitung */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #d97706;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #b45309;
+}
+
+/* Kotak hasil total di bagian bawah */
+.hasil-box {
+  margin-top: 24px;
+  padding: 16px;
+  background-color: #fef3c7;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.hasil-box span {
+  font-size: 12px;
+  color: #92400e;
+}
+
+.hasil-box h2 {
+  margin: 4px 0 0 0;
+  font-size: 24px;
+  color: #78350f;
+}

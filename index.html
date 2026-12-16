@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Ria Jaya Laminates</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="kartu">
+    <h1>Ria Jaya Laminates</h1>
+    <p class="subjudul">Hitung Cepat Estimasi Material Interior</p>
+
+    <!-- Dropdown 1: Jenis Multiplek -->
+    <!-- Dropdown 1: Jenis Material Board -->
+    <label for="jenisMultiplek">Jenis Material</label>
+    <select id="jenisMultiplek">
+      <option value="multiplek" selected>Multiplek</option>
+      <option value="blokmin_df">Blokmin DF (Double Face)</option>
+      <option value="blokmin_sf">Blokmin SF (Single Face)</option>
+      <option value="blockboard">Blockboard</option>
+      <option value="pvc_board">PVC Board</option>
+      <option value="hmr">HMR (High Moisture Resistant)</option>
+      <option value="trimil">Trimil</option>
+    </select>
+
+    <!-- Dropdown 2: Ketebalan (Isinya akan diisi otomatis oleh JavaScript!) -->
+    <label for="ketebalanMultiplek">Ketebalan & Harga Satuan</label>
+    <select id="ketebalanMultiplek"></select>
+
+    <label for="jumlahMultiplek">Jumlah Lembar Multiplek</label>
+    <input type="number" id="jumlahMultiplek" value="0" min="0">
+
+    <label for="jumlahHpl">Jumlah Lembar HPL (Rp 145.000/lbr)</label>
+    <input type="number" id="jumlahHpl" value="0" min="0">
+
+    <button id="tombolHitung">Hitung Total Biaya</button>
+
+    <div class="hasil-box">
+      <span>Estimasi Total:</span>
+      <h2 id="teksTotal">Rp 0</h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
